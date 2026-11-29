@@ -8,6 +8,8 @@ uses a team of AI agents (built with the Agno framework and a Groq LLM) to turn 
 forecast into plain-language, money-saving advice: the cheapest hours to run
 appliances, charge an EV and use a home battery.
 
+📋 **[Business analysis docs](docs/ba/README.md)**: scope, stakeholders, 56 user stories, data flow, ERD and traceability matrix.
+
 ## Features
 - **Day-ahead forecast** — 24-hour predicted vs actual price with a Monte Carlo Dropout 95% risk band
 - **Money-saving plan** — best times to run each appliance, plus add-your-own-device
